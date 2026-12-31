@@ -1,0 +1,33 @@
+{
+ "m_acilis": {
+  "loopStart": 0.5,
+  "loopEnd": 57.1
+ },
+ "m_kosu": {
+  "loopStart": 0.5,
+  "loopEnd": 52.3
+ },
+ "m_dovus": {
+  "loopStart": 0.5,
+  "loopEnd": 57.5
+ },
+ "m_final": {
+  "loopStart": 0.5,
+  "loopEnd": 57.3
+ },
+ "a_gerilim": {
+  "loopStart": 0.5,
+  "loopEnd": 29.0
+ },
+ "a_kapi": {
+  "loopStart": 0.5,
+  "loopEnd": 14.5
+ },
+ "a_yagmur": {
+  "loopStart": 0.5,
+  "loopEnd": 14.0
+ },
+ "j_baslik": {},
+ "j_gecme": {},
+ "j_over": {}
+}
