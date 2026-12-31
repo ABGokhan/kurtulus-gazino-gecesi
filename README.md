@@ -29,6 +29,12 @@
 | Sola / sağa yumruk | Ekranın sol / sağ yarısı | ← / → |
 | Müzik aç-kapa | ♫ düğmesi (sağ üst) | M |
 | Efekt aç-kapa | 🔊 düğmesi (sağ üst) | S |
+| Tam ekran | ⛶ düğmesi (sağ üst) | F |
+
+### Tam ekran
+
+- **Android / bilgisayar:** sağ üstteki tam ekran düğmesi adres çubuğunu gizler; Android'de ekran yataya kilitlenir.
+- **iPhone:** Safari tam ekranı desteklemediği için oyunu GitHub Pages adresinden açıp **Paylaş → Ana Ekrana Ekle** yap. Ana ekrandaki simgeden açınca adres çubuğu olmadan açılır.
 
 ## Klasör yapısı
 
